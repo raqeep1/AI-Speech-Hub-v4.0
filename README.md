@@ -1,5 +1,7 @@
 # AI Speech Hub v4.0
 
+This is a python project to convert the text in arabic to voice by using `edge_tts` and `customtkinter`.
+
 هذا مشروع بايثون بسيط لتحويل النص العربي إلى صوت باستخدام `edge_tts` وواجهة `customtkinter`.
 
 ## المتطلبات
